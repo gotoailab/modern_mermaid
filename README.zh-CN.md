@@ -250,7 +250,7 @@ graph TD
 
 ## 🌟 Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=gotoailab/modern_mermaid&type=Date)](https://star-history.com/#gotoailab/modern_mermaid&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=gotoailab/modern_mermaid&type=Date)](https://star-history.dera.page/#gotoailab/modern_mermaid&Date)
 
 ---
 
